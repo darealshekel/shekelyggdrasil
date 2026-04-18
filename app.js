@@ -1,33 +1,34 @@
 const profile = {
-  name: "Your Name",
-  tag: "Tap one and go",
-  bio: "A direct hub for the five places you actually want people to reach.",
-  footer: "Replace the five sample links in app.js with your real destinations.",
+  name: "ShekelTree",
+  tag: "Personal link index",
+  bio: "Five sharp exits for the places you actually want people to land.",
+  status: "Five destinations live",
+  footer: "Replace the labels and URLs in app.js, then publish to GitHub Pages.",
   links: [
     {
       title: "Instagram",
-      description: "Photos, stories, and daily updates.",
-      url: "https://instagram.com/"
+      url: "https://www.instagram.com/",
+      label: "Visual feed and daily updates"
     },
     {
       title: "YouTube",
-      description: "Videos, clips, and long-form content.",
-      url: "https://youtube.com/"
+      url: "https://www.youtube.com/",
+      label: "Videos, clips, and long-form drops"
     },
     {
       title: "Discord",
-      description: "Community chat and announcements.",
-      url: "https://discord.com/"
+      url: "https://discord.com/",
+      label: "Community room and live announcements"
     },
     {
       title: "Store",
-      description: "Products, offers, and checkout.",
-      url: "https://example.com/store"
+      url: "https://www.shopify.com/",
+      label: "Products, offers, and checkout"
     },
     {
       title: "Contact",
-      description: "Booking, business, or direct inquiries.",
-      url: "https://cal.com/"
+      url: "https://cal.com/",
+      label: "Bookings, business, and direct reach"
     }
   ]
 };
@@ -39,39 +40,33 @@ function setText(id, value) {
   }
 }
 
-function getInitials(name) {
-  return name
-    .split(" ")
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((part) => part[0].toUpperCase())
-    .join("");
-}
-
 function renderLinks() {
   const grid = document.getElementById("linksGrid");
   const links = profile.links.slice(0, 5);
 
   grid.innerHTML = links.map((link, index) => `
     <a
-      class="link-card"
+      class="link-button"
       href="${link.url}"
       target="_blank"
       rel="noreferrer"
-      style="animation-delay:${420 + (index * 90)}ms"
+      style="animation-delay:${220 + (index * 70)}ms"
     >
-      <div class="link-main">
+      <div class="link-index">${String(index + 1).padStart(2, "0")}</div>
+      <div class="link-copy">
         <p class="link-title">${link.title}</p>
-        <p class="link-desc">${link.description}</p>
+        <p class="link-meta">${link.label}</p>
       </div>
       <div class="link-arrow" aria-hidden="true">↗</div>
     </a>
   `).join("");
+
+  setText("linkCount", `${String(links.length).padStart(2, "0")} links`);
 }
 
 setText("profileName", profile.name);
 setText("profileTag", profile.tag);
 setText("profileBio", profile.bio);
+setText("profileStatus", profile.status);
 setText("footerText", profile.footer);
-setText("avatarInitials", getInitials(profile.name) || "YT");
 renderLinks();
