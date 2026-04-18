@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShekelTree</title>
+  <meta name="description" content="A clean link hub for all the links you want in one place.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="card">
+      <section class="hero">
+        <div class="avatar" id="avatarInitials" aria-hidden="true">S</div>
+        <div class="hero-copy">
+          <p class="eyebrow" id="profileTag">Link hub</p>
+          <h1 id="profileName">ShekelTree</h1>
+          <p class="bio" id="profileBio">
+            Put your main links here and send one URL instead of five.
+          </p>
+        </div>
+      </section>
+
+      <section class="meta-strip">
+        <div class="meta-item">
+          <span class="meta-label">Location</span>
+          <strong id="profileLocation">Online</strong>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Focus</span>
+          <strong id="profileFocus">Projects, socials, contact</strong>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <p>Featured Links</p>
+          <span>Edit them in <code>app.js</code></span>
+        </div>
+        <div class="links-grid" id="linksGrid"></div>
+      </section>
+
+      <footer class="footer">
+        <p id="footerText">Built for GitHub Pages.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
