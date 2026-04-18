@@ -3,52 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ShekelTree</title>
-  <meta name="description" content="A refined five-link hub with a strong editorial landing layout.">
+  <title>Shekel</title>
+  <meta name="description" content="A minimal premium link hub.">
+  <link rel="icon" type="image/png" href="assets/shekel-favicon.png">
+  <link rel="shortcut icon" href="assets/shekel-favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <div class="background-field" aria-hidden="true">
-    <div class="background-grid"></div>
-    <div class="background-orbit orbit-large"></div>
-    <div class="background-orbit orbit-small"></div>
-    <div class="background-beam beam-one"></div>
-    <div class="background-beam beam-two"></div>
-    <div class="background-glow glow-one"></div>
-    <div class="background-glow glow-two"></div>
-    <div class="background-noise"></div>
-  </div>
-
-  <main class="page-shell">
-    <section class="hero-layout">
-      <div class="identity-column">
-        <p class="eyebrow" id="profileTag">Personal link index</p>
-        <h1 id="profileName">ShekelTree</h1>
-        <p class="lead" id="profileBio">
-          A cleaner way to send the five links that actually matter.
-        </p>
-
-        <div class="signal-row">
-          <div class="signal-chip">
-            <span class="signal-dot"></span>
-            <span id="profileStatus">Five destinations live</span>
-          </div>
-          <p class="signal-copy" id="footerText">Update labels and URLs in app.js.</p>
-        </div>
-      </div>
-
-      <div class="links-panel">
-        <div class="panel-header">
-          <p>Direct access</p>
-          <span id="linkCount">05 links</span>
-        </div>
-        <div class="links-stack" id="linksGrid"></div>
-      </div>
-    </section>
-  </main>
+  <body>
+    <main class="page-shell">
+      <section class="link-hub" aria-labelledby="profileName">
+        <p class="kicker">Link index</p>
+        <h1 id="profileName">Shekel</h1>
+        <div class="links-list" id="linksGrid"></div>
+      </section>
+    </main>
 
   <script src="app.js"></script>
 </body>
