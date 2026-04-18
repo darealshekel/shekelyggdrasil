@@ -1,40 +1,33 @@
 const profile = {
   name: "Your Name",
-  tag: "One page for everything",
-  bio: "Replace these sample links with your real socials, stores, channels, booking pages, and anything else you want people to reach from one clean URL.",
-  location: "Israel",
-  focus: "Socials, work, contact",
-  footer: "Edit the profile and links inside app.js, then push to GitHub Pages.",
+  tag: "Tap one and go",
+  bio: "A direct hub for the five places you actually want people to reach.",
+  footer: "Replace the five sample links in app.js with your real destinations.",
   links: [
     {
       title: "Instagram",
-      description: "Main profile, reels, and story updates.",
-      url: "https://instagram.com/",
-      badge: "Social"
+      description: "Photos, stories, and daily updates.",
+      url: "https://instagram.com/"
     },
     {
       title: "YouTube",
-      description: "Long-form videos, clips, and live recordings.",
-      url: "https://youtube.com/",
-      badge: "Video"
+      description: "Videos, clips, and long-form content.",
+      url: "https://youtube.com/"
     },
     {
       title: "Discord",
-      description: "Community chat, announcements, and support.",
-      url: "https://discord.com/",
-      badge: "Community"
+      description: "Community chat and announcements.",
+      url: "https://discord.com/"
     },
     {
       title: "Store",
-      description: "Products, checkout, and current offers.",
-      url: "https://example.com/store",
-      badge: "Shop"
+      description: "Products, offers, and checkout.",
+      url: "https://example.com/store"
     },
     {
-      title: "Booking",
-      description: "Call scheduling, inquiries, and business contact.",
-      url: "https://cal.com/",
-      badge: "Work"
+      title: "Contact",
+      description: "Booking, business, or direct inquiries.",
+      url: "https://cal.com/"
     }
   ]
 };
@@ -57,13 +50,18 @@ function getInitials(name) {
 
 function renderLinks() {
   const grid = document.getElementById("linksGrid");
-  grid.innerHTML = profile.links.map((link, index) => `
-    <a class="link-card" href="${link.url}" target="_blank" rel="noreferrer" style="animation-delay:${index * 80}ms">
+  const links = profile.links.slice(0, 5);
+
+  grid.innerHTML = links.map((link, index) => `
+    <a
+      class="link-card"
+      href="${link.url}"
+      target="_blank"
+      rel="noreferrer"
+      style="animation-delay:${420 + (index * 90)}ms"
+    >
       <div class="link-main">
-        <p class="link-title">
-          <span>${link.title}</span>
-          <span class="link-badge">${link.badge}</span>
-        </p>
+        <p class="link-title">${link.title}</p>
         <p class="link-desc">${link.description}</p>
       </div>
       <div class="link-arrow" aria-hidden="true">↗</div>
@@ -74,8 +72,6 @@ function renderLinks() {
 setText("profileName", profile.name);
 setText("profileTag", profile.tag);
 setText("profileBio", profile.bio);
-setText("profileLocation", profile.location);
-setText("profileFocus", profile.focus);
 setText("footerText", profile.footer);
 setText("avatarInitials", getInitials(profile.name) || "YT");
 renderLinks();
