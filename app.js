@@ -10,6 +10,10 @@ const profile = {
       url: "https://darealshekel.github.io/shekelfusion/"
     },
     {
+      title: "Roster HQ",
+      url: "https://darealshekel.github.io/rosterhq/"
+    },
+    {
       title: "SOON...",
       url: "",
       disabled: true
